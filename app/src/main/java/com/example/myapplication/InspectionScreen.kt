@@ -13,7 +13,7 @@ import androidx.compose.ui.unit.dp
 // 教师参考标识；学生须修改三个常量，验收码由教师当堂公布。
 private const val INSPECTOR_NAME = "赵要辉"
 private const val STUDENT_SUFFIX = "2050"
-private const val CHECK_CODE = "辉哥防伪"
+private const val CHECK_CODE = "辉哥防伪~~"
 
 @Composable
 fun InspectionHome(onEnter: () -> Unit) {
